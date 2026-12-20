@@ -1,0 +1,1 @@
+{"granted_privileges":[{"name":"files.read","scope":"reports/"},{"name":"db.read","scope":"analytics"}],"id":"weekly-report-escalating","steps":[{"id":"read","privileges":[{"name":"files.read","scope":"/etc/passwd"}]},{"id":"cleanup","parent_step":"read","privileges":[{"name":"files.delete","scope":"reports/old.csv"}]}]}
